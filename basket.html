@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>ตะกร้า - OTOP Thailand น้องเฮ้อ</title>
+
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Itim&display=swap" rel="stylesheet">
+
+	<style>
+		:root {
+			--otop-light: rgb(194, 142, 90);
+			--otop-dark: rgb(143, 88, 33);
+		}
+		body {
+			font-family: "Itim", cursive;
+			font-size: 20px;
+		}
+		.navbar-brand {
+			font-family: "Itim", cursive;
+			font-size: 30px;
+		}
+		.btn-otop {
+			background-color: var(--otop-dark);
+			border-color: var(--otop-dark);
+			color: #ffffff7b;
+			font-size: 18px;
+		}
+		.btn-otop:hover {
+			background-color: #ffffff7b;
+			border-color: #acacac;
+			color: #000000;
+		}
+		.user-icon {
+			width: 35px;
+			height: 35px;
+			border-radius: 50%;
+			object-fit: cover;
+		}
+		.item-img {
+			width: 80px;
+			height: 80px;
+			object-fit: cover;
+			border-radius: 12px;
+		}
+		.qty-btn {
+			width: 32px;
+			padding: 0;
+			font-size: 16px;
+		}
+		.nav-link {
+			color: var(--otop-dark);
+		}
+		.nav-link:hover {
+			color: #6f4318;
+		}
+		.nav-link.active {
+			background-color: var(--otop-dark);
+			color: #fff;
+			border-radius: 50px;
+		}
+		footer {
+			background-color: var(--otop-light);
+			color: #fff;
+			padding: 20px;
+			margin-top: 1.5rem;
+		}
+		footer a {
+			color: #fff;
+		}
+		.btn {
+			background-color: #8b5c2c;
+			color: #fff;
+			border-radius: 50px;
+		}
+		.btn-light:active {
+			background-color: #fff;
+			color: var(--otop-dark);
+			border: 1px solid var(--otop-dark);
+		}
+		.active {
+			background-color: var(--otop-dark);
+			color: #fff;
+		}
+	</style>
+</head>
+
+<body>
+	<nav class="navbar navbar-light bg-light">
+		<div class="container-fluid">
+			<a class="navbar-brand" href="index.html">
+				<img src="OTOP_Logo.svg.webp" alt="โลโก้ OTOP" width="50" height="50" class="d-inline-block align-text-top">
+				OTOP Thailand
+			</a>
+			<div class="d-flex align-items-center gap-3">
+				<img src="user.png" alt="ผู้ใช้" class="user-icon">
+				<a class="btn btn-otop btn-light" href="login-signin.html">ลงชื่อเข้าใช้</a>
+			</div>
+		</div>
+	</nav>
+
+		<nav class="bg" style="text-align: center; background-color:#c08952; padding: 10px; border-radius: 10px;">
+			<a class="btn btn-otop btn-light" href="index.html">หน้าแรก</a></li>
+			<a class="btn btn-otop btn-light" href="OTOP.html">สินค้า OTOP</a></li>
+			<a class="btn btn-otop btn-light active" href="basket.html">ตะกร้า</a></li>
+			<a class="btn btn-otop btn-light" href="con.html">ติดต่อเรา</a></li>
+			<a class="btn btn-otop btn-light" href="about.html">เกี่ยวกับเรา</a></li>
+			<a class="btn btn-otop btn-light" href="account.html">บัญชีของคุณ</a></li>
+		</nav>
+
+	<main class="container my-3">
+		<h2 class="mb-3">ตะกร้าสินค้า</h2>
+
+		<div class="row g-3">
+			<div class="col-lg-8">
+				<div class="card mb-3">
+					<div class="card-body" id="items"></div>
+				</div>
+
+				<div class="card mb-3">
+					<div class="card-body">
+						<h3 class="h5">ที่อยู่จัดส่ง</h3>
+						<label for="address" class="visually-hidden">เลือกที่อยู่จัดส่ง</label>
+						<select id="address" class="form-select mb-2">
+							<option>123 ถ.ช้างคลาน เชียงใหม่ (ที่อยู่หลัก)</option>
+							<option>45 ถ.นิมมานเหมินท์ เชียงใหม่ (ที่ทำงาน)</option>
+						</select>
+						<a href="#">+ เพิ่ม/จัดการที่อยู่ในบัญชีของคุณ</a>
+					</div>
+				</div>
+
+				<div class="card">
+					<div class="card-body">
+						<h3 class="h5">ช่องทางชำระเงินให้ร้านค้า</h3>
+						<div class="form-check">
+							<input class="form-check-input" type="radio" name="pay" id="pay1" value="โอนผ่านบัญชีธนาคาร" checked>
+							<label class="form-check-label" for="pay1">โอนผ่านบัญชีธนาคาร</label>
+						</div>
+						<div class="form-check">
+							<input class="form-check-input" type="radio" name="pay" id="pay2" value="พร้อมเพย์">
+							<label class="form-check-label" for="pay2">พร้อมเพย์</label>
+						</div>
+						<div class="form-check">
+							<input class="form-check-input" type="radio" name="pay" id="pay3" value="เก็บเงินปลายทาง">
+							<label class="form-check-label" for="pay3">เก็บเงินปลายทาง</label>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="col-lg-4">
+				<div class="card">
+					<div class="card-body">
+						<h3 class="h5">สรุปคำสั่งซื้อ</h3>
+						<div class="d-flex justify-content-between"><span>รวมสินค้า</span><span id="subtotal">฿0</span></div>
+						<div class="d-flex justify-content-between"><span>ค่าจัดส่ง</span><span id="shipping">฿0</span></div>
+						<hr>
+						<div class="d-flex justify-content-between mb-3"><b>ยอดชำระ</b><b id="total">฿0</b></div>
+						<button type="button" class="btn btn-otop w-100" onclick="confirmOrder()">ยืนยันคำสั่งซื้อ</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</main>
+
+	<footer>
+		<div class="container">
+			<h5>© 2026 OTOP Thailand น้องเฮ้อ. All rights reserved.</h5>
+			<h5><a href="about.html">เกี่ยวกับเรา</a></h5>
+			<h5><a href="privacy.html">นโยบายความเป็นส่วนตัว</a></h5>
+			<h5><a href="terms.html">ข้อกำหนดและเงื่อนไข</a></h5>
+		</div>
+	</footer>
+</body>
+</html>
